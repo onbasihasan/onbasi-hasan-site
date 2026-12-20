@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Onbaşı Hasan | Bir Ömür, Bir Nöbet, Bir Hatıra">
+<meta property="og:description" content="Onbaşı Hasan'ın hayatı, Mescid-i Aksa'daki nöbeti, tanıklıklar, zaman çizelgesi ve kaynak arşivi.">
+<meta name="description" content="Onbaşı Hasan'ın hayatı, Mescid-i Aksa'daki nöbeti ve hakkında aktarılan tarihî tanıklıklar.">
+<title>Onbaşı Hasan | Bir Ömür, Bir Nöbet, Bir Hatıra</title>
+<style>
+:root{--ink:#17251f;--green:#183c31;--gold:#c8a66a;--paper:#f7f5ef;--muted:#69736d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--paper);line-height:1.7}
+header{position:absolute;top:0;left:0;right:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:22px 7%;color:white;border-bottom:1px solid #ffffff35}
+.brand{font-size:1.1rem;letter-spacing:.12em;text-transform:uppercase;font-weight:bold}
+nav{display:flex;gap:22px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font:500 .85rem Arial,sans-serif}nav a:hover{color:var(--gold)}
+.hero{min-height:650px;display:flex;align-items:center;padding:150px 10% 100px;color:white;background:linear-gradient(90deg,rgba(8,25,20,.88),rgba(8,25,20,.45)),url('https://upload.wikimedia.org/wikipedia/commons/d/dc/Jerusalem-A-Quds-2013%282%29-Aerial-Al-Aqsa_Mosque_Compound-%28south_exposure%29.jpg') center/cover}
+.hero-inner{max-width:760px}.eyebrow{font:600 .75rem Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#e3c58b}
+h1{font-size:clamp(3.5rem,8vw,7rem);line-height:.98;margin:18px 0 22px;font-weight:normal;letter-spacing:-.04em}
+.hero p{font-size:1.25rem;max-width:620px;color:#f0eee7}.hero a.cta{display:inline-block;margin-top:22px;padding:13px 22px;border:1px solid var(--gold);color:white;text-decoration:none;font:600 .8rem Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+main{max-width:1120px;margin:auto;padding:0 28px}.intro{padding:90px 0 65px;display:grid;grid-template-columns:1fr 1.4fr;gap:60px;align-items:start}
+.kicker{color:#987a48;font:700 .72rem Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+h2{font-size:clamp(2rem,4vw,3.1rem);font-weight:normal;line-height:1.12;margin:12px 0 20px;color:var(--green)}
+.lead{font-size:1.2rem}.note{border-left:3px solid var(--gold);padding:5px 0 5px 20px;color:var(--muted);font: .9rem/1.7 Arial,sans-serif}
+.section{padding:70px 0;border-top:1px solid #dedbd2}.section-head{max-width:700px;margin-bottom:35px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:white;padding:26px;border:1px solid #e8e4da;min-height:220px}
+.card .num{font:700 .72rem Arial,sans-serif;color:#a18451;letter-spacing:.15em}.card h3{font-size:1.35rem;font-weight:normal;color:var(--green);margin:14px 0 10px}.card p{color:#59635d;margin:0;font-size:.98rem}
+/* Zaman çizelgesi */
+.timeline{position:relative;max-width:900px;margin:10px auto 0;padding-left:30px}
+.timeline:before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:2px;background:#d8c69f}
+.timeline-item{position:relative;padding:0 0 30px 28px}
+.timeline-item:last-child{padding-bottom:0}
+.timeline-item:before{content:"";position:absolute;left:-28px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--gold);border:3px solid var(--paper);box-shadow:0 0 0 1px var(--gold)}
+.timeline-date{font:700 .75rem Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#987a48}
+.timeline-item h3{font-size:1.3rem;font-weight:normal;color:var(--green);margin:5px 0 7px}
+.timeline-item p{margin:0;color:#59635d}
+.timeline-item a{color:#315b4a}
+.timeline-note{margin-top:28px}
+.quote{padding:55px 8%;background:var(--green);color:#fff;margin:25px 0 75px;text-align:center}
+.quote blockquote{font-size:clamp(1.5rem,3vw,2.4rem);line-height:1.35;margin:0 auto 18px;max-width:800px}
+.quote small{font: .75rem Arial,sans-serif;letter-spacing:.1em;color:#d9c18f;text-transform:uppercase}
+.sources{background:#eeece5;padding:30px}.sources h3{margin-top:0;color:var(--green);font-weight:normal;font-size:1.5rem}
+.sources li{margin:8px 0}.sources a{color:#315b4a}
+footer{background:#102a22;color:#d9dfda;padding:35px 7%;font: .8rem Arial,sans-serif;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){header{position:absolute;align-items:flex-start;gap:14px;flex-direction:column;padding:18px 6%}nav{gap:12px}nav a{font-size:.72rem}.hero{min-height:620px;padding:170px 7% 80px}.intro{grid-template-columns:1fr;gap:12px;padding:65px 0 45px}.grid{grid-template-columns:1fr}.section{padding:52px 0}main{padding:0 20px}}
+
+.mosque-thumb{width:100%;height:210px;object-fit:cover;border:1px solid #e4dfd2;margin:12px 0;background:#ece8dc;display:block}
+.mosque-caption{font:.8rem/1.5 Arial,sans-serif;color:var(--muted);margin-bottom:12px}
+.map-shell{display:grid;grid-template-columns:1.6fr 1fr;gap:18px;align-items:start}
+.map-controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.map-btn{background:white;color:var(--green);border:1px solid #cfc8b8;padding:8px 12px;font:600 .78rem Arial,sans-serif;cursor:pointer;border-radius:2px}
+.map-btn[aria-pressed="true"],.map-btn:hover{background:var(--green);color:white;border-color:var(--green)}
+.map-marker{cursor:pointer;transition:transform .15s ease}
+.map-marker:hover circle{stroke:var(--gold);stroke-width:6}
+.map-panel{background:white;border:1px solid #e8e4da;padding:24px}
+.map-panel .num{font:700 .72rem Arial,sans-serif;color:#a18451;letter-spacing:.15em}
+.map-panel h3{font-size:1.35rem;font-weight:normal;color:var(--green);margin:10px 0 10px}
+.map-panel p{color:#59635d;margin:0 0 12px;font-size:.96rem}
+@media(max-width:860px){.map-shell{grid-template-columns:1fr}}
+/* Mobil menü ve aktif bölüm vurgusu */
+.menu-toggle{display:none;background:rgba(24,60,49,.85);color:#fff;border:1px solid var(--gold);padding:8px 12px;font:600 .8rem Arial,sans-serif;cursor:pointer;border-radius:2px}
+nav a.active{color:var(--gold);border-bottom:1px solid var(--gold);padding-bottom:2px}
+
+/* Kaynak karşılaştırma tablosu ve filtreler */
+.filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.filter-btn{background:white;color:var(--green);border:1px solid #cfc8b8;padding:8px 14px;font:600 .8rem Arial,sans-serif;cursor:pointer;border-radius:2px}
+.filter-btn[aria-pressed="true"],.filter-btn:hover{background:var(--green);color:white;border-color:var(--green)}
+.archive-item[hidden]{display:none}
+.type-badge{display:inline-block;margin-bottom:8px;padding:3px 9px;background:#f3efe4;color:#6d5832;border:1px solid #dfd6c0;font:700 .7rem Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.cite-btn{margin-top:12px;background:transparent;color:var(--green);border:1px solid #c9c2b2;padding:5px 10px;font:600 .75rem Arial,sans-serif;cursor:pointer;border-radius:2px}
+.cite-btn:hover{background:#f3efe4}
+.cite-status{font:.78rem Arial,sans-serif;color:#315b4a;margin-left:8px}
+
+.table-wrap{overflow-x:auto;background:white;border:1px solid #e8e4da;margin-top:20px}
+table.comp-table{width:100%;border-collapse:collapse;font:.9rem/1.55 Arial,sans-serif;text-align:left}
+table.comp-table th,table.comp-table td{padding:12px 14px;border-bottom:1px solid #ece8de;vertical-align:top}
+table.comp-table th{background:#f2efe6;color:var(--green);font-weight:700}
+
+/* Katkı ve güncelleme kutusu */
+.meta-box{background:white;border:1px solid #e8e4da;padding:24px;margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.meta-box h4{margin:0 0 8px;color:var(--green);font:700 .85rem Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em}
+.meta-box p{margin:0;color:#59635d;font:.92rem/1.6 Arial,sans-serif}
+
+/* Harita bağlam notu */
+.map-context{background:#f3efe4;border-left:3px solid var(--green);padding:12px 16px;margin-bottom:14px;font:.88rem/1.6 Arial,sans-serif;color:var(--ink)}
+
+@media(max-width:760px){
+  .menu-toggle{display:inline-block}
+  nav{display:none;width:100%;flex-direction:column;gap:10px;background:rgba(16,42,34,.96);padding:14px;border:1px solid #ffffff2b;margin-top:6px}
+  nav.open{display:flex}
+  .meta-box{grid-template-columns:1fr}
+}
+
+@media print{
+  header,.menu-toggle,.filter-bar,.map-controls,.cite-btn,.hero a.cta{display:none !important}
+  body{background:white;color:black}
+  .section,.card,.sources{border-color:#ccc;box-shadow:none}
+}
+
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">Onbaşı Hasan</div>
+  <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menü</button>
+  <nav id="main-nav" aria-label="Ana menü">
+    <a href="#hikaye">Hikâyesi</a><a href="#ilhan-bardakci">İlhan Bardakçı</a><a href="#onbasi-hasan-biyografi">Biyografi</a><a href="#tanıklıklar">Tanıklıklar</a><a href="#zaman-cizelgesi">Zaman çizelgesi</a><a href="#aciklamalar">Açıklamalar</a><a href="#anisini-yasatan-yerler">Anısını yaşatan yerler</a><a href="#edebiyat-sanat">Edebiyat ve sanat</a><a href="#mekan">Nöbet yeri</a><a href="#harita">Harita</a><a href="#sozluk">Sözlük</a><a href="#kaynaklar">Kaynaklar</a>
+  </nav>
+</header>
+<section class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Bir tarihî hatıranın izinde</div>
+    <h1>ONBAŞI<br>HASAN</h1>
+    <p>Bir ömür, bir nöbet, bir hatıra… Kudüs’te, Mescid-i Aksa’da adı anlatılmaya devam eden Iğdırlı Osmanlı askerinin izini sürüyoruz.</p>
+    <a class="cta" href="#hikaye">Hikâyeyi keşfet</a>
+  </div>
+</section>
+<main>
+<section class="intro" id="hikaye">
+  <div><div class="kicker">Onbaşı Hasan</div><h2>Bir askerin ardında kalan hatıra</h2></div>
+  <div>
+    <p class="lead">Onbaşı Hasan, Mescid-i Aksa ile özdeşleşen Osmanlı askerlerinden biri olarak çeşitli tanıklık ve anlatımlarda yer alır. Bu dijital arşiv, onun hayatını ve Kudüs’teki nöbetine dair aktarılan hatıraları bir araya getirmeyi amaçlıyor.</p>
+    <p>Onun hakkında anlatılanları aktarırken sözlü tanıklıkları, yayımlanmış haberleri ve doğrulanması gereken tarihî iddiaları birbirinden ayırıyoruz. Böylece hatıraya saygı gösterirken tarihî güvenilirliği de korumayı hedefliyoruz.</p>
+    <div class="note">Onbaşı Hasan’a ait olduğu kesin biçimde doğrulanmamış fotoğraflar, gerçek portresiymiş gibi kullanılmamalıdır.</div>
+  </div>
+</section>
+
+
+
+<section class="section" id="onbasi-hasan-biyografi">
+  <div class="section-head">
+    <div class="kicker">Biyografi ve kaynak sınırları</div>
+    <h2>Onbaşı Hasan hakkında bilinenler ve doğrulanması gerekenler</h2>
+    <p class="lead">Onbaşı Hasan’a dair bilgiler ağırlıklı olarak 20. yüzyıl tanıklıklarına ve sonraki aktarımlara dayanır; arşiv belgeleriyle bağımsız olarak doğrulanmamış ayrıntılar kesin bilgi gibi sunulmamalıdır.</p>
+  </div>
+  <div class="grid">
+    <article class="card">
+      <div class="num">01 / KİMLİK VE ANLATI</div>
+      <h3>Iğdırlı Hasan Onbaşı</h3>
+      <p>Tanıklık ve hatıralarda Kudüs’te Mescid-i Aksa çevresinde nöbet tuttuğu aktarılan Osmanlı askeri olarak anılır. Doğum ve vefat tarihleri ile resmî sicil kayıtları bu arşivde bağımsız birincil belge olarak doğrulanmış değildir.</p>
+    </article>
+    <article class="card">
+      <div class="num">02 / BİRLİK VE KOMUTAN</div>
+      <h3>Aktarılan askerî bilgiler</h3>
+      <p>İlhan Bardakçı’nın hatırasında 20. Kolordu, 36. Tabur, 8. Bölük bünyesindeki 11. Ağır Makineli Tüfek Takımı ve Kolağası Musa Efendi ifadeleri geçer; bunlar hatıranın anlatım sınırları içinde değerlendirilir.</p>
+    </article>
+    <article class="card">
+      <div class="num">03 / GÖRSEL İLKE</div>
+      <h3>Portre ve görsel doğruluk</h3>
+      <p>İnternette Onbaşı Hasan’a ait olduğu öne sürülen görsellerin gerçek portresi olduğu kesinleşmemiştir. Bu nedenle arşivde doğrulanmamış portre görseli yerine kaynaklı mekân ve eser kayıtları esas alınır.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="ilhan-bardakci">
+  <div class="section-head">
+    <div class="kicker">Hikâyenin anlatılmaya başlaması</div>
+    <h2>İlhan Bardakçı’nın Tanıklığı: Ona Mescid-i Aksa’da Rastladım</h2>
+    <p class="lead">Onbaşı Hasan’ın hikâyesinin geniş çevrelere ulaşmasında, gazeteci-yazar İlhan Bardakçı’nın 1972 yılında Kudüs’te yaşadığını anlattığı karşılaşma belirleyici bir yer tutar. Aşağıdaki metin, Bardakçı’nın hatırasının site içinde okunabilmesi için hazırlanmış ayrıntılı bir anlatımıdır.</p>
+  </div>
+  <article class="card" style="min-height:0;padding:34px">
+    <div class="num">KUDÜS · MESCİD-İ AKSA · 21 MAYIS 1972</div>
+    <h3>Mescid-i Aksa’nın avlusunda karşılaştığı yaşlı asker</h3>
+    <p>Bardakçı, hatırasına Kudüs’te bulunduğu günü ve yeri kaydederek başlar. Gazeteci arkadaşı Said Terzioğlu ile Mescid-i Aksa’yı gezerken avludaki merdivenlerin başında, uzun boylu, çok zayıf ve üzerindeki kıyafeti ilk bakışta seçilemeyen yaşlı bir adam görür. Yanındaki görevliye bu kişinin kim olduğunu sorar; aldığı cevap, adamın yıllardır orada bulunduğu, çevresindekilerle pek konuşmadığı yönündedir.</p>
+    <p>Bardakçı, nedenini tam açıklayamadığı bir yakınlıkla adama yaklaşır ve Türkçe selam verir. Yaşlı adamın kendisine yine Anadolu Türkçesiyle karşılık vermesi onu şaşırtır. Kim olduğunu sorduğunda adam, Kudüs’ün elden çıktığı dönemde bölgede bırakılan artçı birlikte görev yaptığını anlatır.</p>
+    <h3>Hasan Onbaşı’nın kendisini tanıtması</h3>
+    <p>Hatırada yaşlı asker, kendisini 20. Kolordu, 36. Tabur, 8. Bölük bünyesindeki 11. Ağır Makineli Tüfek Takımı’nın komutanı Iğdırlı Onbaşı Hasan olarak tanıtır. Bardakçı’nın aktardığına göre Hasan, Kudüs’teki görev yerini terk etmediğini ve kendisine verilen nöbeti sürdürdüğünü söyler. Bu askerî birlik ve görev bilgileri, Bardakçı’nın yayımlanmış hatırasında yer alan anlatımdır; burada bağımsız askerî sicil belgesi olarak sunulmamaktadır.</p>
+    <h3>Kumandana ulaştırılmasını istediği emanet</h3>
+    <p>Hasan Onbaşı’nın Bardakçı’ya anlattığı en çarpıcı bölüm, eski kumandanına iletilmesini istediği mesajdır. Hatıraya göre Hasan, kendisini Kudüs’te bırakan kumandanı Kolağası Musa Efendi’nin Tokat Sancağı’nda bulunabileceğini söyler ve ona selamının iletilmesini ister. Mesajının özü, kendisine emanet edilen nöbet yerinde kaldığı ve vazifesini tamamladığıdır.</p>
+    <blockquote style="margin:26px 0;padding:18px 24px;border-left:3px solid var(--gold);background:#f7f5ef;color:var(--green);font-size:1.2rem">“Tekmilim tamamdır kumandanım.”</blockquote>
+    <p>Bu kısa cümle, Bardakçı’nın hatırasında anlatının duygusal merkezini oluşturur: yıllar sonra karşılaştığı yaşlı asker, kendisini unutulmuş hissetse de emanet bildiği göreve bağlılığını sürdürmektedir. Bardakçı, bu karşılaşmayı daha sonra televizyonda anlattığını, anlatının ardından dönemin Genelkurmay Başkanı’nın kendisini arayarak askere ulaşmak için yardım istediğini de yazar.</p>
+    <h3>Bir hatıranın kamuoyuna taşınması</h3>
+    <p>Bardakçı yazısını, Onbaşı Hasan’ı okurlarına tanıtarak bitirir. Bu hatıra, Hasan Onbaşı’nın adının daha geniş çevrelere ulaşmasında ve sonraki yıllarda kitaplarda, konuşmalarda, haberlerde ve sahne eserlerinde yeniden anlatılmasında önemli bir başlangıç noktası olmuştur. Daha sonraki aktarımlar bu hatıraya dayanıyor olabilir; bu nedenle her yeni aktarım, Bardakçı’nın özgün anlatısından ayrı bir kaynak olarak değerlendirilmelidir.</p>
+    <p class="note" style="margin-top:24px">Kaynak künyesi: İlhan Bardakçı, “Ona Mescid-i Aksa’da Rastladım”, Zafer Dergisi, Ağustos 2016 sayısı. Dergide yazı, Bardakçı’nın bir hatırası olarak yayımlanmıştır. Bu sayfadaki metin yazının tamamının kopyası değil, içeriğini ve ana olay akışını aktaran editoryal bir özet/anlatımdır.</p>
+  </article>
+</section>
+
+<section class="section" id="tanıklıklar">
+  <div class="section-head"><div class="kicker">Aktarılan hatıralar</div><h2>Onu anlatan tanıklıklar</h2><p>Onbaşı Hasan hakkında öne çıkan anlatımlar, kendi kaynaklarının sınırları belirtilerek sunulmalıdır.</p></div>
+  <div class="filter-bar" role="group" aria-label="Arşiv kayıt filtresi">
+    <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Tümü</button>
+    <button type="button" class="filter-btn" data-filter="taniklik" aria-pressed="false">Tanıklık ve hatıra</button>
+    <button type="button" class="filter-btn" data-filter="mekan" aria-pressed="false">Cami ve mekân</button>
+    <button type="button" class="filter-btn" data-filter="eser" aria-pressed="false">Edebiyat ve sahne</button>
+    <button type="button" class="filter-btn" data-filter="konusma" aria-pressed="false">Konuşma ve yazı</button>
+  </div>
+  <div class="grid">
+    <article class="card archive-item" data-category="taniklik"><div class="num">01 / İKRİME SABRİ</div><h3>Günlük nöbeti</h3><p>Şeyh İkrime Sabri’nin Anadolu Ajansı’na aktardığına göre Hasan, sabah namazından önce alana gelir ve yatsı sonrasında ayrılırdı. Bu bilgi bir tanıklık aktarımıdır.</p></article>
+    <article class="card archive-item" data-category="taniklik"><div class="num">02 / İLHAN BARDAKÇI</div><h3>Merdiven başındaki karşılaşma</h3><p>İlhan Bardakçı, 21 Mayıs 1972 tarihli hatırasında kapalı çarşı tarafından geçip avludan ilerlediğini ve merdivenlerin başında Hasan’ı gördüğünü anlatır.</p></article>
+    <article class="card archive-item" data-category="taniklik"><div class="num">03 / ARAŞTIRMA</div><h3>Doğrulanması gerekenler</h3><p>Doğum ve vefat tarihleri, askerî birlik bilgileri, görev süresi ve bazı anlatılardaki ayrıntılar bağımsız arşiv kayıtlarıyla desteklenmeden kesin bilgi olarak sunulmamalıdır.</p></article>
+  </div>
+</section>
+
+
+<section class="section" id="zaman-cizelgesi">
+  <div class="section-head">
+    <div class="kicker">Kronolojik akış</div>
+    <h2>Zaman çizelgesi</h2>
+    <p>Tanıklıkların aktarıldığı tarihler ile Onbaşı Hasan’ın adını yaşatan yapı ve kamuya açık kayıtların başlıca kronolojik durakları.</p>
+  </div>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-date">21 MAYIS 1972 (HATIRA TARİHİ)</div>
+      <h3>Kudüs’te Mescid-i Aksa karşılaşması</h3>
+      <p>Gazeteci İlhan Bardakçı, Mescid-i Aksa avlusunda karşılaştığını aktardığı yaşlı askerle yaptığı görüşmeyi daha sonra yayımlanan hatırasında kaleme aldı.</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-date">26 MAYIS 2017</div>
+      <h3>Gazze’de Onbaşı Hasan Camii’nin açılışı</h3>
+      <p>İHH İnsani Yardım Vakfı tarafından Gazze’nin Tel el-Heva bölgesinde inşa edilen Onbaşı Hasan Camii ibadete açıldı.</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-date">10 ARALIK 2017</div>
+      <h3>Kamuya açık konuşmalarda anılması</h3>
+      <p>Cumhurbaşkanı Recep Tayyip Erdoğan, Sivas’taki konuşmasında İlhan Bardakçı’nın aktardığı Onbaşı Hasan hatırasına yer verdi.</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-date">27 EKİM 2021</div>
+      <h3>Iğdır’da cami projesinin temel atılması</h3>
+      <p>Iğdır Konaklı Mahallesi’nde Iğdırlı Onbaşı Hasan Camii için Iğdır İl Müftülüğü koordinesinde temel atma töreni düzenlendi.</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-date">17 EKİM 2023 &amp; 30 KASIM 2023</div>
+      <h3>Meclis konuşması ve Gazze’deki caminin yıkımı</h3>
+      <p>17 Ekim 2023’te TBMM grup toplantısında Onbaşı Hasan’dan söz edildi; 30 Kasım 2023’te Anadolu Ajansı, Gazze’deki Onbaşı Hasan Camii’nin saldırılarda yıkıldığını duyurdu.</p>
+    </div>
+  </div>
+  <p class="note timeline-note">Not: Zaman çizelgesi, aktarılan hatıralardaki tarihleri ve yayımlanmış haber/konuşma kayıtlarını bir araya getirir; arşiv belgeleriyle doğrulanmış kesin biyografik kronoloji yerine geçmez.</p>
+</section>
+
+<section class="section" id="anisini-yasatan-yerler">
+  <div class="section-head">
+    <div class="kicker">Hatırayı yaşatan eserler</div>
+    <h2>Onbaşı Hasan’ın anısını yaşatan yerler</h2>
+    <p class="lead">Onbaşı Hasan’ın adını taşıyan veya onun hatırasını yaşatmak amacıyla başlatılan eserleri, yapım ve güncel durum bilgileriyle birlikte kaydediyoruz.</p>
+  </div>
+  <div class="grid">
+    <article class="card archive-item" data-category="mekan">
+      <div class="num">GAZZE · FİLİSTİN · 2017</div>
+      <h3>Onbaşı Hasan Camii</h3>
+      <img class="mosque-thumb" src="image_generation_content/3004198214264317058" alt="Gazze Tel el-Heva Onbaşı Hasan Camii mimari görselleştirmesi">
+      <div class="mosque-caption">Gazze (Tel el-Heva) Onbaşı Hasan Camii için hazırlanan temsili mimari görsel (2023’te yıkıldığı bildirilen yapı için anma görseli).</div>
+      <p>İHH İnsani Yardım Vakfı tarafından Gazze’nin batısındaki Tel el-Heva bölgesinde inşa edildi ve 26 Mayıs 2017’de ibadete açıldı. İHH’nın faaliyet raporunda caminin 500 m² büyüklüğünde olduğu ve aynı anda 1.800 kişinin ibadet edebildiği belirtiliyor.</p>
+      <p style="margin-top:12px"><strong>Sonraki durum:</strong> Anadolu Ajansı’nın 30 Kasım 2023 tarihli haberine göre cami, Gazze’ye yönelik saldırılarda yıkıldı. Bu nedenle burada tarihî bir anma kaydı olarak yer alıyor; günümüzde ayakta olduğu anlamına gelmiyor.</p>
+      <p style="margin-top:14px"><a href="https://www.openstreetmap.org/search?query=Tel%20el-Heva%2C%20Gaza" target="_blank" rel="noopener">Tel el-Heva konumunu haritada ara</a></p>
+      <p style="margin-top:8px"><a href="https://ihh.org.tr/haber/gazzedeki-onbasi-hasan-camii-ibadete-acildi" target="_blank" rel="noopener">İHH: Caminin açılış haberi</a> · <a href="https://www.aa.com.tr/tr/pg/foto-galeri/ihhnin-gazzede-insa-ettirdigi-onbasi-hasan-camii-israil-saldirilarinda-yikildi/0" target="_blank" rel="noopener">AA: Yıkıldığına ilişkin haber ve fotoğraflar</a></p>
+    </article>
+    <article class="card archive-item" data-category="mekan">
+      <div class="num">IĞDIR · TÜRKİYE · 2021</div>
+      <h3>Iğdırlı Onbaşı Hasan Camii projesi</h3>
+      <img class="mosque-thumb" src="image_generation_content/1837963924840480525" alt="Iğdır Konaklı Mahallesi Iğdırlı Onbaşı Hasan Camii projesi görselleştirmesi">
+      <div class="mosque-caption">Iğdır Konaklı Mahallesi’nde temeli atılan cami projesi için hazırlanan temsili mimari görsel (resmî açılışına dair bağımsız kayıt ayrıca teyit edilmelidir).</div>
+      <p>Iğdır Konaklı Mahallesi’nde, Onbaşı Hasan’ın adını taşıyacak caminin temeli 27 Ekim 2021’de Iğdır İl Müftülüğü koordinasyonunda atıldı. Diyanet’in haberinde temel atma töreni ve caminin adı doğrulanıyor.</p>
+      <p style="margin-top:12px"><strong>Durum notu:</strong> Bu güncelleme hazırlanırken caminin tamamlanarak ibadete açıldığını doğrulayan güvenilir bir yayın tespit edilemedi. Bu nedenle kayıt, tamamlanmış eser değil, temeli atılmış proje olarak gösterilmektedir.</p>
+      <p style="margin-top:14px"><a href="https://www.openstreetmap.org/search?query=Konakl%C4%B1%20Mahallesi%2C%20I%C4%9Fd%C4%B1r" target="_blank" rel="noopener">Iğdır Konaklı Mahallesi’ni haritada ara</a></p>
+      <p style="margin-top:8px"><a href="https://igdir.diyanet.gov.tr/sayfalar/contentdetail.aspx?ContentId=1187&MenuCategory=Kurumsal" target="_blank" rel="noopener">Iğdır İl Müftülüğü: Temel atma haberi</a></p>
+    </article>
+  </div>
+  <p class="note" style="margin-top:22px">Editoryal not: Bu bölümde yalnızca Onbaşı Hasan’ın adını taşıdığı kaynakla doğrulanabilen eserler listelenmiştir. Bir projenin temelinin atılması, tamamlandığı veya bugün kullanılabilir durumda olduğu anlamına gelmez. Yeni ve doğrulanabilir bilgiler geldikçe kayıtlar güncellenecektir.</p>
+</section>
+
+
+<section class="section" id="edebiyat-sanat">
+  <div class="section-head">
+    <div class="kicker">Roman · Tiyatro · Sahne</div>
+    <h2>Onbaşı Hasan’ın edebiyatta ve sanatta izleri</h2>
+    <p>Onbaşı Hasan’ın hikâyesi kitaplara ve sahne eserlerine de konu olmuştur. Bu bölümde, onun hayatından esinlenen edebî ve sanatsal çalışmaları; türlerini ve kaynaklarını belirterek bir araya getiriyoruz.</p>
+  </div>
+  <div class="grid">
+    <article class="card archive-item" data-category="eser">
+      <div class="num">TARİHÎ ROMAN</div>
+      <h3>Kudüs’teki Son Osmanlı</h3>
+      <p><strong>Yazar:</strong> İsmail Bilgin<br><strong>Yayınevi:</strong> Timaş Yayınları<br><strong>ISBN:</strong> 9786050833928</p>
+      <p style="margin-top:12px">Iğdırlı Hasan Onbaşı’nın anlatısını tarihî roman kurgusu içinde ele alan eser. Roman, tarihî kaynak veya tek başına biyografik belge olarak değerlendirilmemelidir.</p>
+      <p style="margin-top:14px"><a href="https://www.roveyayinevi.com.tr/shop/kudusteki-son-osmanl%C4%B1-82125" target="_blank" rel="noopener">Kitap bilgileri</a> · <a href="https://www.arifankitapevi.com/kudusteki-son-osmanli-igdirli-hasan-onbasi-urun27146.html" target="_blank" rel="noopener">Kitap künyesi</a></p>
+    </article>
+    <article class="card archive-item" data-category="eser">
+      <div class="num">TİYATRO OYUNU</div>
+      <h3>Aşk Derinlerde Onbaşı</h3>
+      <p><strong>Yazan ve yöneten:</strong> Yaşar Elmas<br><strong>Topluluk:</strong> OyunBozan Atölye</p>
+      <p style="margin-top:12px">Iğdırlı Hasan Onbaşı’nın hikâyesinden hareketle hazırlanan oyun; tiyatral anlatım, animasyon ve bestelenmiş metinleri bir araya getiriyor. 2024 yılında İstanbul’da sahnelendi; üniversitelerde ve farklı şehirlerde de gösterimleri yapıldı.</p>
+      <p style="margin-top:14px"><a href="https://www.aa.com.tr/tr/kultur/kuduste-nobette-kalan-son-osmanli-askerinin-hikayesi-sahneye-tasindi/3365836" target="_blank" rel="noopener">Anadolu Ajansı haberi</a> · <a href="https://www.igdir.edu.tr/blog/haberler-3/universitemizde-ask-derinlerde-onbas-tiyatro-oyunu-sergilendi-2068" target="_blank" rel="noopener">Iğdır Üniversitesi gösterimi</a> · <a href="https://bandirma.edu.tr/tr/www/h/Universitemizde-Ask-Derinlerde-Onbasi-Tiyatrosu-Sahnelendi-27576" target="_blank" rel="noopener">Bandırma Üniversitesi gösterimi</a></p>
+    </article>
+    <article class="card archive-item" data-category="eser">
+      <div class="num">TİYATRO METİNLERİ · YAYINCI KATALOĞU</div>
+      <h3>Bizim Hikâyeler 1 – Tiyatro Metinleri</h3>
+      <p><strong>Yazar:</strong> Sadık Okuducu<br><strong>Yayınevi:</strong> Çınaraltı Yayınları<br><strong>ISBN:</strong> 9786258621761</p>
+      <p style="margin-top:12px">Yayınevi tanıtımında, kitapta Mescid-i Aksa’nın son nöbetçisi Iğdırlı Hasan Onbaşı’nın hikâyesine de yer verildiği belirtiliyor. Katalogda Aralık 2026 yayın tarihi ve 160 sayfa bilgisi yer alıyor.</p>
+      <p style="margin-top:14px"><a href="https://www.cinaralti.com.tr/bizim-hikayeler-1-tiyatro-metinleri-9-15-yas" target="_blank" rel="noopener">Yayınevi sayfası</a> · <a href="https://www.kitapyurdu.com/kitap/bizim-hikayeler-1-tiyatro-metinleri/778911.html" target="_blank" rel="noopener">Kitap künyesi</a></p>
+    </article>
+    <article class="card archive-item" data-category="eser">
+      <div class="num">TİYATRO METİNLERİ · YAYINCI KATALOĞU</div>
+      <h3>Bizim Hikâyeler 2 – Tiyatro Metinleri</h3>
+      <p><strong>Yazar:</strong> Sadık Okuducu<br><strong>Yayınevi:</strong> Çınaraltı Yayınları<br><strong>ISBN:</strong> 9786258621778</p>
+      <p style="margin-top:12px">Yayınevi kataloğunda Iğdırlı Hasan Onbaşı, kitapta sahneye taşınan tarihî şahsiyetlerden biri olarak listeleniyor. Katalogda Aralık 2026 yayın tarihi ve 232 sayfa bilgisi bulunuyor.</p>
+      <p style="margin-top:14px"><a href="https://www.cinaralti.com.tr/bizim-hikayeler-2-tiyatro-metinleri" target="_blank" rel="noopener">Yayınevi sayfası</a></p>
+    </article>
+  </div>
+  <div class="sources" style="margin-top:22px">
+    <h3>Fotoğraf ve tarihî doğruluk notu</h3>
+    <p>İnternette Onbaşı Hasan’a ait olduğu ileri sürülen fotoğrafın, yapılan araştırmalar sonucunda gerçek portresi olmadığı değerlendirilmiştir. Bu nedenle sitede söz konusu görsel Onbaşı Hasan’ın fotoğrafı olarak kullanılmamaktadır. Kitap kapakları, tiyatro afişleri ve sahne fotoğrafları ise yalnızca ilgili sanat eserlerini tanıtmak amacıyla gösterilebilir.</p>
+    <p>Roman ve tiyatro eserleri, tarihî anlatıdan esinlenen kurmaca veya dramatizasyon içerebilir. Bunlar dönemin birincil tarihî belgesi olarak değil, Onbaşı Hasan’ın hikâyesinin kültür ve sanattaki yansımaları olarak sunulmaktadır.</p>
+  </div>
+</section>
+
+<section class="section" id="mekan">
+  <div class="section-head"><div class="kicker">Kudüs'teki izleri</div><h2>Nöbet tuttuğu yerler</h2><p>Tanıklıklarda geçen mekân tarifleri, Mescid-i Aksa yerleşkesindeki konumlarla ilişkilendiriliyor. Bazı tariflerin tam noktası kesin değildir.</p></div>
+  <div class="grid">
+    <article class="card"><div class="num">TANIKLIK</div><h3>Kubbetü’s-Sahra merdivenleri</h3><p>İkrime Sabri’nin anlatımında, Harem-i Şerif’in kuzey tarafından Kubbetü’s-Sahra’ya çıkan merdivenlerin başı Hasan’ın her gün bulunduğu yer olarak tarif edilir.</p></article>
+    <article class="card"><div class="num">HATIRA</div><h3>“12 bin şamdanlı avlu”</h3><p>İlhan Bardakçı’nın hatırasında geçen bu ifade, anlatının kendi terminolojisiyle aktarılmaktadır. Avlunun tam sınırları ve şamdan sayısı bağımsız olarak doğrulanmış değildir.</p></article>
+    <article class="card"><div class="num">GÜNLÜK RUTİN</div><h3>Sabah namazından yatsıya</h3><p>Sabri’nin aktardığına göre Hasan, sabah namazından önce gelir, gün boyunca görev yerinde kalır ve yatsıdan sonra ayrılırdı.</p></article>
+  </div>
+</section>
+
+<section class="section" id="harita">
+  <div class="section-head"><div class="kicker">Mekânsal izler</div><h2>Onbaşı Hasan'ın nöbet noktaları</h2><p>Tanıklıklarda geçen yerleri harita üzerindeki işaretlere veya butonlara tıklayarak inceleyebilirsiniz. İşaretlerden biri, Bardakçı'nın tarifine dayanarak yaklaşık konumlandırılmıştır.</p></div>
+  <div class="map-context"><strong>Harita notu:</strong> Bu çizim şematik ve temsili bir yerleşke planıdır; ölçekli harita veya kesin koordinat belgesi değildir. İşaretler, tanıklıklarda geçen mekân tariflerini birlikte incelemek için sunulmuştur.</div>
+  <div class="map-controls" role="group" aria-label="Harita noktaları seçimi">
+    <button type="button" class="map-btn" data-spot-btn="1" aria-pressed="true">1 · Kuzey merdivenleri</button>
+    <button type="button" class="map-btn" data-spot-btn="2" aria-pressed="false">2 · “12 bin şamdanlı avlu” (yaklaşık)</button>
+    <button type="button" class="map-btn" data-spot-btn="3" aria-pressed="false">3 · Kubbetü’s-Sahra</button>
+  </div>
+  <div class="map-shell">
+    <div id="hasan-map" role="img" aria-label="Mescid-i Aksa yerleşkesini temsili olarak gösteren etkileşimli şematik harita" style="border:1px solid #d8d3c7;background:#e9e5d9;overflow:hidden">
+      <svg viewBox="0 0 1000 520" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" style="display:block;min-height:300px">
+        <defs>
+          <pattern id="stone" width="34" height="24" patternUnits="userSpaceOnUse"><path d="M0 0H34M0 12H34M17 0V12M8 12V24" fill="none" stroke="#c9c2b2" stroke-width="1"/></pattern>
+          <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#26352d" flood-opacity=".2"/></filter>
+        </defs>
+        <rect width="1000" height="520" fill="#e9e5d9"/>
+        <path d="M0 0H1000V520H0Z" fill="url(#stone)" opacity=".42"/>
+        <path d="M85 70 Q500 5 915 78 L945 420 Q520 500 62 420Z" fill="#d7d0bd" stroke="#a99f89" stroke-width="8"/>
+        <path d="M110 92 Q500 35 890 100 L910 398 Q500 460 95 395Z" fill="#c7d0b9" stroke="#71836d" stroke-width="5"/>
+        <path d="M145 125 Q500 80 855 130 L870 365 Q500 420 130 360Z" fill="#d9ddc9" stroke="#a4ad91" stroke-width="2"/>
+        <g fill="#c8b99c" stroke="#a18f70" stroke-width="3"><path d="M180 150h120v55H180z"/><path d="M700 145h115v62H700z"/><path d="M170 300h100v45H170z"/><path d="M735 290h90v55h-90z"/></g>
+        <g fill="#f1eee4" stroke="#b5aa92" stroke-width="3"><path d="M370 115h250v36H370z"/><path d="M360 365h280v32H360z"/></g>
+        <g transform="translate(500 250)" filter="url(#shadow)"><circle r="86" fill="#d6c7a5" stroke="#9b865d" stroke-width="5"/><circle r="68" fill="#f0e6cc" stroke="#b99b65" stroke-width="3"/><path d="M-54 0Q-50-65 0-73Q50-65 54 0Q50 65 0 73Q-50 65-54 0Z" fill="#d7b84f" stroke="#94743c" stroke-width="4"/><path d="M-44 0Q-40-48 0-55Q40-48 44 0Q40 48 0 55Q-40 48-44 0Z" fill="#e9cf70" stroke="#a98a43" stroke-width="2"/><path d="M0-74V-93" stroke="#94743c" stroke-width="5"/><path d="M-9-91H9L0-108Z" fill="#94743c"/></g>
+        <g font-family="Arial,sans-serif" fill="#314438"><text x="500" y="28" text-anchor="middle" font-size="19" font-weight="bold" letter-spacing="3">HAREM-İ ŞERİF</text><text x="500" y="475" text-anchor="middle" font-size="17">Şematik yerleşke gösterimi · Ölçekli harita değildir</text></g>
+        <g filter="url(#shadow)" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">
+          <g class="map-marker" data-spot="1" transform="translate(300 125)"><circle r="22" fill="#183c31" stroke="#c8a66a" stroke-width="5"/><text y="7" font-size="19" fill="white">1</text></g>
+          <g class="map-marker" data-spot="2" transform="translate(650 315)"><circle r="22" fill="#9b7540" stroke="white" stroke-width="5"/><text y="7" font-size="19" fill="white">2</text></g>
+          <g class="map-marker" data-spot="3" transform="translate(500 250)"><circle r="22" fill="#315f86" stroke="white" stroke-width="5"/><text y="7" font-size="19" fill="white">3</text></g>
+        </g>
+        <g font-family="Arial,sans-serif" font-size="17" fill="#26382f" font-weight="bold"><text x="195" y="92">Kuzey merdivenleri</text><text x="665" y="350">Avlu tarifi (yaklaşık)</text><text x="605" y="230">Kubbetü’s-Sahra</text></g>
+        <path d="M65 55l0 48m-12-12 12 12 12-12" stroke="#52634f" stroke-width="4" fill="none"/><text x="65" y="40" text-anchor="middle" font-family="Arial" font-size="17" fill="#52634f">K</text>
+      </svg>
+    </div>
+    <aside class="map-panel" id="map-detail" aria-live="polite">
+      <div class="num" id="map-detail-num">01 / İKRİME SABRİ'NİN ANLATIMI</div>
+      <h3 id="map-detail-title">Kuzey merdivenleri</h3>
+      <p id="map-detail-desc">Harem-i Şerif'in kuzey tarafından Kubbetü's-Sahra'ya çıkan merdivenlerin başı. Şeyh İkrime Sabri’nin anlatımında Hasan’ın günlük nöbetiyle ilişkilendirilir.</p>
+      <p class="note" id="map-detail-note">Şematik yerleşke gösterimidir; kesin koordinat yerine tanıklıktaki mekân tarifini yansıtır.</p>
+    </aside>
+  </div>
+  <p class="note" style="margin-top:15px">Harita işaretleri tarihî tanıklıkların tariflerini görselleştirmek içindir; özellikle “12 bin şamdanlı avlu” işareti kesin koordinat olarak değerlendirilmemelidir.</p>
+  <div class="grid" style="margin-top:22px">
+    <article class="card"><div class="num">01 / İKRİME SABRİ'NİN ANLATIMI</div><h3>Kuzey merdivenleri</h3><p>Harem-i Şerif'in kuzey tarafından Kubbetü's-Sahra'ya çıkan merdivenlerin başı.</p></article>
+    <article class="card"><div class="num">02 / İLHAN BARDAKÇI'NIN HATIRASI</div><h3>“12 bin şamdanlı avlu”</h3><p>Kapalı çarşı tarafından giriş ve avlu tarifine dayanan yaklaşık işaret.</p></article>
+    <article class="card"><div class="num">03 / YERLEŞKE</div><h3>Kubbetü's-Sahra</h3><p>Tanıklıkta adı geçen yapının konumu; nöbet noktasının kendisi olduğu iddiası değildir.</p></article>
+  </div>
+</section>
+
+<section class="section" id="aciklamalar">
+  <div class="section-head">
+    <div class="kicker">Kamuya açık konuşma ve yazılar</div>
+    <h2>Onbaşı Hasan hakkında açıklamalar</h2>
+    <p>Devlet adamları ve kamuoyunda tanınan isimlerin Onbaşı Hasan'ı andığı konuşma ve yazılardan doğrulanabilen kayıtlar. Her kartta açıklamanın tarihi ve özgün kaynağı yer alır.</p>
+  </div>
+  <div class="grid">
+    <article class="card archive-item" data-category="konusma">
+      <div class="num">01 / RECEP TAYYİP ERDOĞAN · KONUŞMA</div>
+      <h3>Sivas Toplu Açılış Töreni</h3>
+      <p><strong>10 Aralık 2017</strong> · Sivas</p>
+      <p style="margin-top:10px">Erdoğan, konuşmasında İlhan Bardakçı'nın 1972 yılında Mescid-i Aksa ziyareti sırasında Onbaşı Hasan'la karşılaşmasına ilişkin hatırasını aktarıyor ve Hasan'ı “Kudüs'teki son nöbetçimiz Iğdırlı Hasan Onbaşı” sözleriyle anıyor.</p>
+      <p style="margin-top:12px"><a href="https://www.akparti.org.tr/haberler/cumhurbaskani-erdogan-in-sivas-toplu-acilis-toreni-nde-yaptigi-konusmasinin-tam-metni/" target="_blank" rel="noopener">AK Parti resmî sitesinde konuşmanın tam metni ↗</a></p>
+      <p class="note" style="margin-top:12px">Kayıt türü: konuşma metni. Hasan hakkındaki bölüm, İlhan Bardakçı'nın hatırasının Erdoğan tarafından aktarılmasıdır.</p>
+    </article>
+    <article class="card archive-item" data-category="konusma">
+      <div class="num">02 / DEVLET BAHÇELİ · KONUŞMA</div>
+      <h3>TBMM Grup Toplantısı</h3>
+      <p><strong>17 Ekim 2023</strong> · TBMM</p>
+      <p style="margin-top:10px">Bahçeli, grup toplantısında 1972 yılında Mescid-i Aksa'da Onbaşı Hasan'la karşılaşılmasına ilişkin anlatıyı aktarıyor; Hasan'ın 1982'de vefat ettiğini belirterek konuşmasını “Bugün ise nöbet manen ve gıyaben bizlerdedir” sözleriyle sürdürüyor.</p>
+      <p style="margin-top:12px"><a href="https://www.mhp.org.tr/htmldocs/mhp/5241/mhp/Milliyetci_Hareket_Partisi_Genel_Baskani_Sayin_Devlet_BAHCELI__nin_TBMM_Grup_Toplantisinda_yapmis_olduklari_konusma_17_Ekim_2.html" target="_blank" rel="noopener">MHP resmî sitesinde konuşmanın tam metni ↗</a></p>
+      <p class="note" style="margin-top:12px">Kayıt türü: konuşma metni. Hasan hakkındaki anlatı, konuşmanın 1972'deki karşılaşmayı ele alan bölümündedir.</p>
+    </article>
+    <article class="card archive-item" data-category="konusma">
+      <div class="num">03 / ÜMİT ÖZDAĞ · KÖŞE YAZISI</div>
+      <h3>Kudüs'te Son Türk Askeri</h3>
+      <p><strong>30 Kasım 2018</strong> · Yeniçağ</p>
+      <p style="margin-top:10px">Ümit Özdağ imzasıyla yayımlanan “Kudüs'te son Türk askeri” başlıklı yazı, bir akademik derginin kaynakçasında Yeniçağ bağlantısı ve 30 Kasım 2018 tarihiyle kayıtlıdır.</p>
+      <p style="margin-top:12px"><a href="https://www.yenicaggazetesi.com.tr/kuduste-son-turk-askeri-33467yy.htm" target="_blank" rel="noopener">Yeniçağ'daki yazı kaydını aç ↗</a></p>
+      <p class="note" style="margin-top:12px">Editoryal not: Bibliyografik kayıt tespit edilmiştir; özgün Yeniçağ sayfası bu güncelleme hazırlanırken doğrudan açılamadığından tam metin aktarılmamıştır.</p>
+    </article>
+  </div>
+  <div class="sources" style="margin-top:24px">
+    <h3>Bu bölümün kaynak notu</h3>
+    <ul>
+      <li><a href="https://www.akparti.org.tr/haberler/cumhurbaskani-erdogan-in-sivas-toplu-acilis-toreni-nde-yaptigi-konusmasinin-tam-metni/" target="_blank" rel="noopener">AK Parti — Erdoğan'ın Sivas Toplu Açılış Töreni konuşma metni</a> (10 Aralık 2017).</li>
+      <li><a href="https://www.mhp.org.tr/htmldocs/mhp/5241/mhp/Milliyetci_Hareket_Partisi_Genel_Baskani_Sayin_Devlet_BAHCELI__nin_TBMM_Grup_Toplantisinda_yapmis_olduklari_konusma_17_Ekim_2.html" target="_blank" rel="noopener">MHP — Devlet Bahçeli'nin TBMM Grup Toplantısı konuşma metni</a> (17 Ekim 2023).</li>
+      <li><a href="https://dergipark.org.tr/tr/download/article-file/1721380#page=7" target="_blank" rel="noopener">DergiPark'ta yayımlanan akademik makalenin kaynakçası</a> — Ümit Özdağ, “Kudüs'te son Türk askeri”, Yeniçağ (30 Kasım 2018) künyesi.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="quote">
+  <blockquote>“Bir tarihî şahsiyeti anlamak, onun hakkında anlatılanları dikkatle dinlemek ve belgelerin izini sürmekle başlar.”</blockquote>
+  <small>Onbaşı Hasan Dijital Arşivi · Editoryal yaklaşım</small>
+</section>
+
+<section class="section" id="sozluk">
+  <div class="section-head">
+    <div class="kicker">Kavram ve kaynak rehberi</div>
+    <h2>Tarihî ve mekânsal sözlük</h2>
+    <p class="lead">Anlatılarda, tanıklıklarda ve arşiv notlarında geçen temel kavramları; metni daha anlaşılır ve ölçülü okuyabilmek için bir araya getiriyoruz.</p>
+  </div>
+  <div class="grid">
+    <article class="card archive-item" data-category="taniklik">
+      <div class="num">01 / KAVRAM</div>
+      <h3>Sözlü tanıklık ve hatıra</h3>
+      <p>Bir kişinin kendi gördüğünü, duyduğunu veya yaşadığını sonradan aktarmasıdır. Kıymetlidir; ancak tek başına resmî arşiv belgesi yerine geçmez, anlatanın aktarım sınırları içinde değerlendirilir.</p>
+    </article>
+    <article class="card archive-item" data-category="taniklik">
+      <div class="num">02 / KAVRAM</div>
+      <h3>Birincil arşiv belgesi</h3>
+      <p>Dönemine ait resmî kayıt, askerî belge, yazışma veya doğrudan kanıt niteliğindeki evraktır. Sözlü anlatımlardaki ayrıntıların kesinleşmesi için bağımsız belgelerle teyit edilmesi gerekir.</p>
+    </article>
+    <article class="card archive-item" data-category="mekan">
+      <div class="num">03 / MEKÂN</div>
+      <h3>Harem-i Şerif ve Kubbetü’s-Sahra</h3>
+      <p>Harem-i Şerif (Mescid-i Aksa yerleşkesi), içinde Kıble Mescidi, Kubbetü’s-Sahra, avlular ve merdivenler gibi yapıları barındıran geniş alanı ifade eder. Kubbetü’s-Sahra ise yerleşke içindeki altın kubbeli yapıdır.</p>
+    </article>
+    <article class="card archive-item" data-category="taniklik">
+      <div class="num">04 / ASKERÎ TERİM</div>
+      <h3>Artçı birlik</h3>
+      <p>Bir birliğin geri çekilmesi veya hareketi sırasında geride kalan, teması geciktiren ya da belirli bir noktayı tutmakla görevlendirilen birlik karşılığı olarak anlatılarda geçer.</p>
+    </article>
+    <article class="card archive-item" data-category="taniklik">
+      <div class="num">05 / İDARİ TARİH</div>
+      <h3>Sancak ve kolağası</h3>
+      <p>Hatıralarda geçen “sancak” Osmanlı idari taksimatında vilayete bağlı bir yönetim birimini, “kolağası” ise tarihsel rütbe karşılıklarından birini ifade eder; metinde anlatının kendi ifadesi olarak yer alır.</p>
+    </article>
+    <article class="card archive-item" data-category="eser">
+      <div class="num">06 / YÖNTEM</div>
+      <h3>Dramatizasyon ve kurmaca</h3>
+      <p>Roman, tiyatro ve sahne uyarlamalarında anlatıyı güçlendirmek için eklenen diyalog veya kurgusal sahnelerdir. Sanat eserini anlamak için faydalıdır; ancak tarihî kesinlik ölçütü sayılmaz.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="kaynaklar">
+  <div class="section-head"><div class="kicker">Kaynak ve yöntem</div><h2>Hatırayı, kaynağıyla birlikte yaşatmak</h2><p>Bu sayfadaki tanıklıkların izlenebilmesi için başvurulan yayınlar aşağıda listelenmiştir. Yeni belge ve araştırmalar bulundukça arşiv genişletilecektir.</p></div>
+  <div class="sources">
+    <h3>Başvurulan yayınlar</h3>
+    <ul>
+      <li><a href="https://www.aa.com.tr/" target="_blank" rel="noopener">Anadolu Ajansı</a> — “Filistinli âlim Mescid-i Aksa'daki son Osmanlı askeri Onbaşı Hasan'ı anlattı” (25 Şubat 2019).</li>
+      <li><a href="https://www.zaferdergisi.com/" target="_blank" rel="noopener">Zafer Dergisi</a> — İlhan Bardakçı, “Ona Mescid-i Aksa'da Rastladım” (yeniden yayımlanan hatıra).</li>
+      <li><a href="https://ihh.org.tr/haber/gazzedeki-onbasi-hasan-camii-ibadete-acildi" target="_blank" rel="noopener">İHH İnsani Yardım Vakfı</a> — Gazze’de Onbaşı Hasan Camii’nin 26 Mayıs 2017’de ibadete açıldığına ilişkin haber.</li>
+      <li><a href="https://www.aa.com.tr/tr/pg/foto-galeri/ihhnin-gazzede-insa-ettirdigi-onbasi-hasan-camii-israil-saldirilarinda-yikildi/0" target="_blank" rel="noopener">Anadolu Ajansı</a> — Gazze’deki Onbaşı Hasan Camii’nin yıkıldığına ilişkin 30 Kasım 2023 tarihli haber.</li>
+      <li><a href="https://igdir.diyanet.gov.tr/sayfalar/contentdetail.aspx?ContentId=1187&MenuCategory=Kurumsal" target="_blank" rel="noopener">Iğdır İl Müftülüğü</a> — Iğdırlı Onbaşı Hasan Camii’nin 27 Ekim 2021 tarihli temel atma haberi.</li>
+    </ul>
+    <p class="note">Bu site bağımsız bir tarih araştırması ve dijital hatıra arşivi olarak hazırlanmıştır. Tanıklıklar, arşiv belgesiyle doğrulanmış kesin bilgilerle aynı kategoride değerlendirilmemelidir.</p>
+    <div class="table-wrap" aria-label="Kaynak türü ve doğruluk karşılaştırma tablosu">
+      <table class="comp-table">
+        <thead>
+          <tr>
+            <th>Kayıt Türü</th>
+            <th>Örnekler</th>
+            <th>Nasıl Değerlendirilmeli?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Tanıklık ve Hatıra</strong></td>
+            <td>İlhan Bardakçı (1972 karşılaşma hatırası), Şeyh İkrime Sabri aktarımı</td>
+            <td>Anlatanın aktarımına dayanır; bağımsız arşiv belgesi yerine tanıklık kaydıdır.</td>
+          </tr>
+          <tr>
+            <td><strong>Cami ve Mekân Kayıtları</strong></td>
+            <td>Gazze Tel el-Heva Camii (2017 açılış / 2023 yıkım haberi), Iğdır Konaklı Camii projesi (2021 temel atma)</td>
+            <td>Kurumsal haber/duyuru kayıtlarına göre izlenir; yapıların güncel durumu ayrıca teyit edilmelidir.</td>
+          </tr>
+          <tr>
+            <td><strong>Konuşma ve Yazılar</strong></td>
+            <td>Sivas konuşması (2017), TBMM grup konuşması (2023), köşe yazısı kaydı (2018)</td>
+            <td>Kamuya açık konuşma ve yayın kayıtlarıdır; çoğu önceki hatıraları yeniden aktarır.</td>
+          </tr>
+          <tr>
+            <td><strong>Edebiyat ve Sahne</strong></td>
+            <td>Roman, tiyatro oyunu ve oyun metinleri</td>
+            <td>Sanatsal/edebî yorum ve dramatizasyon içerir; birincil tarihî belge değildir.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="meta-box">
+      <div>
+        <h4>Arşiv Güncelleme ve Katkı Notu</h4>
+        <p>Yeni resmî kayıt, arşiv belgesi veya doğrulanabilir kaynak eklendikçe sayfa güncellenir. Doğrulanmamış portre görselleri veya teyitsiz iddialar ayrı notla belirtilir.</p>
+      </div>
+      <div>
+        <h4>Alıntı ve Kullanım</h4>
+        <p>Araştırma veya ödevlerde alıntı yaparken kaynak türünü (hatıra, haber, konuşma veya kurmaca eser) açıkça belirtiniz.</p>
+        <button type="button" class="cite-btn" data-cite="Onbaşı Hasan Dijital Arşivi — Kaynak ve Tanıklık Arşivi (onbasi-hasan-site)">Arşiv künyesini kopyala</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><span>© Onbaşı Hasan Dijital Arşivi</span><span>Bir hatırayı kaynaklarıyla birlikte yaşatmak için.</span><span>Kapak fotoğrafı: Andrew Shiva / Wikimedia Commons, CC BY-SA 4.0</span></footer>
+<script>
+(function(){
+  const spots = {
+    "1": {
+      num: "01 / İKRİME SABRİ'NİN ANLATIMI",
+      title: "Kuzey merdivenleri",
+      desc: "Harem-i Şerif'in kuzey tarafından Kubbetü's-Sahra'ya çıkan merdivenlerin başı. Anlatımda Onbaşı Hasan'ın gündüz saatlerinde bulunduğu nokta olarak tarif edilir.",
+      note: "Tanıklık aktarımıdır; şematik haritadaki konum yaklaşık gösterimdir."
+    },
+    "2": {
+      num: "02 / İLHAN BARDAKÇI'NIN HATIRASI",
+      title: "“12 bin şamdanlı avlu” (yaklaşık)",
+      desc: "İlhan Bardakçı’nın 21 Mayıs 1972 tarihli hatırasındaki kapalı çarşı ve avlu tarifine dayanarak yerleştirilmiş yaklaşık noktadır.",
+      note: "Anlatının kendi ifadesidir; kesin koordinat veya doğrulanmış sayı iddiası değildir."
+    },
+    "3": {
+      num: "03 / YERLEŞKE",
+      title: "Kubbetü’s-Sahra",
+      desc: "Mescid-i Aksa / Harem-i Şerif yerleşkesindeki tarihî yapının şematik konumu.",
+      note: "Yapının yerleşkedeki yerini gösterir; tek başına nöbet noktası olduğu anlamına gelmez."
+    }
+  };
+  const btns = document.querySelectorAll("[data-spot-btn]");
+  const markers = document.querySelectorAll("[data-spot]");
+  const numEl = document.getElementById("map-detail-num");
+  const titleEl = document.getElementById("map-detail-title");
+  const descEl = document.getElementById("map-detail-desc");
+  const noteEl = document.getElementById("map-detail-note");
+
+  function selectSpot(id){
+    const s = spots[id];
+    if(!s) return;
+    if(numEl) numEl.textContent = s.num;
+    if(titleEl) titleEl.textContent = s.title;
+    if(descEl) descEl.textContent = s.desc;
+    if(noteEl) noteEl.textContent = s.note;
+    btns.forEach(b => b.setAttribute("aria-pressed", b.getAttribute("data-spot-btn") === id ? "true" : "false"));
+    markers.forEach(m => {
+      const c = m.querySelector("circle");
+      if(c){
+        const active = m.getAttribute("data-spot") === id;
+        c.setAttribute("stroke", active ? "#c8a66a" : "white");
+        c.setAttribute("stroke-width", active ? "6" : "4");
+      }
+    });
+  }
+
+  btns.forEach(b => b.addEventListener("click", () => selectSpot(b.getAttribute("data-spot-btn"))));
+  markers.forEach(m => {
+    m.setAttribute("tabindex", "0");
+    m.setAttribute("role", "button");
+    m.addEventListener("click", () => selectSpot(m.getAttribute("data-spot")));
+    m.addEventListener("keydown", e => {
+      if(e.key === "Enter" || e.key === " "){
+        e.preventDefault();
+        selectSpot(m.getAttribute("data-spot"));
+      }
+    });
+  });
+  selectSpot("1");
+})();
+
+(function(){
+  // 1. Mobil menü açma/kapama
+  const menuToggle = document.getElementById("menu-toggle");
+  const mainNav = document.getElementById("main-nav");
+  if(menuToggle && mainNav){
+    menuToggle.addEventListener("click", () => {
+      const isOpen = mainNav.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    });
+    mainNav.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        mainNav.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+  }
+
+  // 2. Aktif bölüm vurgusu
+  const navLinks = Array.from(document.querySelectorAll("#main-nav a[href^='#']"));
+  const sectionMap = navLinks
+    .map(a => ({ link: a, el: document.getElementById(a.getAttribute("href").slice(1)) }))
+    .filter(item => item.el);
+
+  function updateActiveNav(){
+    const scrollPos = window.scrollY + 140;
+    let current = sectionMap[0];
+    for(const item of sectionMap){
+      if(item.el.offsetTop <= scrollPos){
+        current = item;
+      }
+    }
+    navLinks.forEach(a => a.classList.remove("active"));
+    if(current) current.link.classList.add("active");
+  }
+  window.addEventListener("scroll", updateActiveNav, { passive: true });
+  updateActiveNav();
+
+  // 3. Kayıt filtreleme (Tanıklık / Cami-Mekân / Konuşma-Yazı / Eser)
+  const filterBtns = document.querySelectorAll("[data-filter]");
+  const archiveItems = document.querySelectorAll("[data-category]");
+  function applyFilter(cat){
+    filterBtns.forEach(b => b.setAttribute("aria-pressed", b.getAttribute("data-filter") === cat ? "true" : "false"));
+    archiveItems.forEach(item => {
+      const cats = (item.getAttribute("data-category") || "").split(",");
+      const show = cat === "all" || cats.includes(cat);
+      item.hidden = !show;
+    });
+  }
+  filterBtns.forEach(btn => {
+    btn.addEventListener("click", () => applyFilter(btn.getAttribute("data-filter")));
+  });
+
+  // 4. Tek tıkla kaynak alıntısı kopyalama
+  document.querySelectorAll("[data-cite]").forEach(btn => {
+    btn.addEventListener("click", async () => {
+      const text = btn.getAttribute("data-cite");
+      let statusEl = btn.nextElementSibling;
+      if(!statusEl || !statusEl.classList.contains("cite-status")){
+        statusEl = document.createElement("span");
+        statusEl.className = "cite-status";
+        btn.insertAdjacentElement("afterend", statusEl);
+      }
+      try{
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          await navigator.clipboard.writeText(text);
+          statusEl.textContent = "Kopyalandı.";
+        } else {
+          statusEl.textContent = text;
+        }
+      } catch(_e){
+        statusEl.textContent = text;
+      }
+    });
+  });
+})();
+
+</script>
+<script>
+(function(){
+  const fallbacks = {
+    "image_generation_content/3004198214264317058": "data:image/svg+xml;utf8," + encodeURIComponent(
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">' +
+      '<rect width="800" height="500" fill="#efe9d8"/>' +
+      '<rect x="24" y="24" width="752" height="452" fill="none" stroke="#c8a66a" stroke-width="3"/>' +
+      '<path d="M250 320 L250 220 Q400 110 550 220 L550 320 Z" fill="#d9c69e" stroke="#183c31" stroke-width="3"/>' +
+      '<rect x="570" y="120" width="38" height="200" fill="#cbb588" stroke="#183c31" stroke-width="3"/>' +
+      '<polygon points="565,120 613,120 589,75" fill="#183c31"/>' +
+      '<text x="400" y="375" text-anchor="middle" font-family="Georgia,serif" font-size="28" fill="#183c31">Onbaşı Hasan Camii (Gazze · Tel el-Heva)</text>' +
+      '<text x="400" y="412" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#69736d">Yerel/bağımsız tarayıcı görünümü için şematik anma görseli</text>' +
+      '</svg>'
+    ),
+    "image_generation_content/1837963924840480525": "data:image/svg+xml;utf8," + encodeURIComponent(
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">' +
+      '<rect width="800" height="500" fill="#e9efe7"/>' +
+      '<rect x="24" y="24" width="752" height="452" fill="none" stroke="#c8a66a" stroke-width="3"/>' +
+      '<polygon points="80,260 280,130 470,220 690,115 760,260" fill="#cfd9cf" stroke="#71836d" stroke-width="2"/>' +
+      '<path d="M230 330 L230 235 Q400 135 570 235 L570 330 Z" fill="#d8cbb0" stroke="#183c31" stroke-width="3"/>' +
+      '<rect x="195" y="140" width="24" height="190" fill="#c7b897" stroke="#183c31" stroke-width="2.5"/>' +
+      '<rect x="581" y="140" width="24" height="190" fill="#c7b897" stroke="#183c31" stroke-width="2.5"/>' +
+      '<text x="400" y="375" text-anchor="middle" font-family="Georgia,serif" font-size="28" fill="#183c31">Iğdırlı Onbaşı Hasan Camii Projesi</text>' +
+      '<text x="400" y="412" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#69736d">Iğdır Konaklı Mahallesi · Yerel/bağımsız tarayıcı görünümü</text>' +
+      '</svg>'
+    )
+  };
+  document.querySelectorAll("img.mosque-thumb").forEach(img => {
+    const rawSrc = img.getAttribute("src") || "";
+    const fb = fallbacks[rawSrc];
+    if(!fb) return;
+    img.addEventListener("error", function onErr(){
+      img.removeEventListener("error", onErr);
+      img.src = fb;
+    });
+  });
+})();
+</script>
+</body>
+</html>
